@@ -8,3 +8,6 @@ Codes for my at the workbench episodes on my YouTube channel [4111Spyglass](http
 - [Putting my PnP machine to the test: the SatNOGS Encoder​](https://youtu.be/pX_CqabWAyU)
 - [Testing PCBs on the Lathe​](https://youtu.be/o1NMdjnVoTk)
 - [I Built a Meshtastic Node Without a Radio​](https://youtu.be/7HfmP9zTIpI)
+- [Testing SX1262 LoRa Radios with My CubeSat Communications Stack​](https://youtu.be/dZkqB7reC4Y)
+- [Changing CubeSat Radio Frequencies Without Losing the Link​](https://youtu.be/sDcaUgIxntw)
+- [The Compiler Already Knew: From Runtime Registration to Compile-Time Dispatch​](https://youtu.be/SyVKqjyU2H0)
